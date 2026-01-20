@@ -1,0 +1,106 @@
+// Formula grammar (pest format - alternative to ANTLR for Rust)
+// This defines the syntax for formulas like "v1 / v2 + 10"
+
+WHITESPACE = _{ " " | "\t" | "\n" | "\r" }
+
+// Entry point
+formula = { SOI ~ expression ~ EOI }
+
+// Expressions with precedence (lowest to highest)
+expression = { ternary }
+
+// Ternary expression: condition ? expr1 : expr2
+ternary = { comparison ~ ("?" ~ expression ~ ":" ~ expression)? }
+
+// Comparison operators
+comparison = { additive ~ (comparison_op ~ additive)* }
+comparison_op = { ">=" | "<=" | "==" | "!=" | ">" | "<" }
+
+// Addition and subtraction
+additive = { multiplicative ~ (additive_op ~ multiplicative)* }
+additive_op = { "+" | "-" }
+
+// Multiplication and division
+multiplicative = { unary ~ (multiplicative_op ~ unary)* }
+multiplicative_op = { "*" | "/" }
+
+// Unary operators
+unary = { unary_op* ~ power }
+unary_op = { "-" | "!" }
+
+// Power (exponentiation) - right associative
+power = { primary ~ ("^" ~ unary)? }
+
+// Primary expressions (highest precedence)
+primary = {
+    function_call |
+    if_expression |
+    number |
+    variable_with_method |
+    variable_ref |
+    "(" ~ expression ~ ")"
+}
+
+// Variable with method call: v1.pSum(from, to), v1.pMin(from, to), v1.period(n), etc.
+// This handles Julia-style method calls on variables
+variable_with_method = {
+    identifier ~ "." ~ method_name ~ "(" ~ method_args? ~ ")"
+}
+
+method_name = @{
+    "pSum" | "pMin" | "pMax" | "pAvg" |
+    "dSum" | "dMin" | "dMax" |
+    "period"
+}
+
+method_args = {
+    expression ~ ("," ~ expression)*
+}
+
+// Variable reference: v1, v2, selfValue, etc.
+// Can include array indexing like v1[1] or v1[s, t]
+variable_ref = ${ 
+    identifier ~ array_index?
+}
+
+identifier = @{ 
+    (ASCII_ALPHA | "_") ~ (ASCII_ALPHANUMERIC | "_")* 
+}
+
+array_index = { 
+    "[" ~ expression ~ ("," ~ expression)* ~ "]" 
+}
+
+// Number literals (including negative, decimals, scientific notation)
+number = @{ 
+    "-"? ~ ASCII_DIGIT+ ~ ("." ~ ASCII_DIGIT+)? ~ (("e" | "E") ~ ("+" | "-")? ~ ASCII_DIGIT+)?
+}
+
+// Function calls: min(a, b), max(a, b, c), floor(x), etc.
+function_call = { 
+    function_name ~ "(" ~ function_args? ~ ")" 
+}
+
+function_args = {
+    expression ~ ("," ~ expression)*
+}
+
+function_name = @{
+    "minimum" | "maximum" |
+    "min" | "max" | 
+    "floor" | "ceil" | "round" | "abs" |
+    "sum" | "avg" | 
+    "pSum" | "pMin" | "pMax" | "pAvg" |
+    "dSum" | "dMin" | "dMax" |
+    "floorOf" | "ceilOf" | "roundOf" | "truncOf" |
+    "currentPeriod" | "previousPeriod" | "indexPeriod" |
+    "firstPeriod" | "lastPeriod" | 
+    "indexYearPeriod" | "firstYearPeriod" | "lastYearPeriod" |
+    "pow" | "ln" | "log" | "exp" | "sqrt" |
+    "modOf" | "meanOf"
+}
+
+// If expression: if condition then expr1 else expr2
+if_expression = {
+    "if" ~ expression ~ "then" ~ expression ~ "else" ~ expression
+}

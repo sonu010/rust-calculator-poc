@@ -1,0 +1,998 @@
+[Docs.rs](https://docs.rs/)
+- 
+            [good_lp-1.14.2](https://docs.rs/good_lp/latest/good_lp/)
+
+
+
+                        good_lp 1.14.2
+
+
+                        [Permalink](https://docs.rs/good_lp/1.14.2/good_lp/)
+
+                        [Docs.rs crate page](https://docs.rs/crate/good_lp/latest)
+
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+
+
+
+
+                            Links
+
+
+                                    [Repository](https://github.com/rust-or/good_lp)
+
+                                [crates.io](https://crates.io/crates/good_lp)
+
+
+
+
+                                [Source](https://docs.rs/crate/good_lp/latest/source/)
+
+
+
+
+                            Owners
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+
+
+
+
+
+
+                            Dependencies
+
+
+
+
+
+                                        [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+        [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+        [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+        [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+        [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+        [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+        [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+        [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+        [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+        [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+        [criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+        [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+
+
+
+
+
+
+
+
+                            Versions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/good_lp/latest)
+
+
+
+
+
+- 
+                        good_lp 1.14.2
+
+
+- 
+                        [Permalink](https://docs.rs/good_lp/1.14.2/good_lp/)
+
+- 
+                        [Docs.rs crate page](https://docs.rs/crate/good_lp/latest)
+
+- 
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+- Links
+- 
+                                    [Repository](https://github.com/rust-or/good_lp)
+
+- 
+                                [crates.io](https://crates.io/crates/good_lp)
+
+- 
+                                [Source](https://docs.rs/crate/good_lp/latest/source/)
+
+- Owners
+- 
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+- 
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+- Dependencies
+- 
+
+
+                                        [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+        [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+        [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+        [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+        [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+        [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+        [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+        [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+        [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+        [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+
+[criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+        [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+
+
+
+- [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+
+- [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+
+- [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+
+- [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+
+- [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+
+- [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+
+- [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+
+- [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+
+- [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+
+- [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+
+- [criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+
+- [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+- Versions
+- 
+
+
+
+
+- 
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/good_lp/latest)
+
+- 
+                [Platform](https://docs.rs/good_lp/latest/good_lp/)
+
+
+
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/good_lp/latest/target-redirect/good_lp/)
+
+
+- 
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/good_lp/latest/target-redirect/good_lp/)
+
+- 
+                [Feature flags](https://docs.rs/crate/good_lp/latest/features)
+
+[good_lp-1.14.2](https://docs.rs/good_lp/latest/good_lp/)
+- 
+                        good_lp 1.14.2
+
+
+- 
+                        [Permalink](https://docs.rs/good_lp/1.14.2/good_lp/)
+
+- 
+                        [Docs.rs crate page](https://docs.rs/crate/good_lp/latest)
+
+- 
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+[Permalink](https://docs.rs/good_lp/1.14.2/good_lp/)
+[Docs.rs crate page](https://docs.rs/crate/good_lp/latest)
+[MIT](https://spdx.org/licenses/MIT)
+- Links
+- 
+                                    [Repository](https://github.com/rust-or/good_lp)
+
+- 
+                                [crates.io](https://crates.io/crates/good_lp)
+
+- 
+                                [Source](https://docs.rs/crate/good_lp/latest/source/)
+
+[Repository](https://github.com/rust-or/good_lp)
+[crates.io](https://crates.io/crates/good_lp)
+[Source](https://docs.rs/crate/good_lp/latest/source/)
+- Owners
+- 
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+- 
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+[lovasoa](https://crates.io/users/lovasoa)
+[github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+- Dependencies
+- 
+
+
+                                        [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+        [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+        [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+        [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+        [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+        [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+        [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+        [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+        [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+        [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+        [criterion ^0.7
+
+dev](https://docs.rs/criterion/%5E0.7/)
+        [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+
+
+
+- [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+
+- [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+
+- [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+
+- [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+
+- [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+
+- [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+
+- [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+
+- [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+
+- [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+
+- [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+
+- [criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+
+- [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+- [clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+
+- [coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+
+- [cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+
+- [fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+
+- [highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+
+- [lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+
+- [lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+
+- [microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+
+- [russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+
+- [float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+
+- [criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+
+- [wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+
+[clarabel ^0.11.0
+
+                    normal
+
+                        optional](https://docs.rs/clarabel/%5E0.11.0/)
+[coin_cbc ^0.1
+
+                    normal
+
+                        optional](https://docs.rs/coin_cbc/%5E0.1/)
+[cplex-rs ^0.1.9
+
+                    normal
+
+                        optional](https://docs.rs/cplex-rs/%5E0.1.9/)
+[fnv ^1.0.5
+
+                    normal](https://docs.rs/fnv/%5E1.0.5/)
+[highs ^2.0.0
+
+                    normal
+
+                        optional](https://docs.rs/highs/%5E2.0.0/)
+[lp-solvers ^1.0.0
+
+                    normal
+
+                        optional](https://docs.rs/lp-solvers/%5E1.0.0/)
+[lpsolve ^1.0.1
+
+                    normal
+
+                        optional](https://docs.rs/lpsolve/%5E1.0.1/)
+[microlp ^0.2.11
+
+                    normal
+
+                        optional](https://docs.rs/microlp/%5E0.2.11/)
+[russcip ^0.9.1
+
+                    normal
+
+                        optional](https://docs.rs/russcip/%5E0.9.1/)
+[float_eq ^1.0
+
+                    dev](https://docs.rs/float_eq/%5E1.0/)
+[criterion ^0.7
+
+                    dev](https://docs.rs/criterion/%5E0.7/)
+[wasm-bindgen-test ^0.3.0
+
+                    dev](https://docs.rs/wasm-bindgen-test/%5E0.3.0/)
+- Versions
+- 
+
+
+
+
+- 
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/good_lp/latest)
+
+[100%
+                                        of the crate is documented](https://docs.rs/crate/good_lp/latest)
+[Platform](https://docs.rs/good_lp/latest/good_lp/)
+- 
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/good_lp/latest/target-redirect/good_lp/)
+
+[x86_64-unknown-linux-gnu](https://docs.rs/crate/good_lp/latest/target-redirect/good_lp/)
+
+[Feature flags](https://docs.rs/crate/good_lp/latest/features)
+- 
+                        [docs.rs](https://docs.rs/good_lp/latest/good_lp/)
+                        [About docs.rs](https://docs.rs/about)[Badges](https://docs.rs/about/badges)[Builds](https://docs.rs/about/builds)[Metadata](https://docs.rs/about/metadata)[Shorthand URLs](https://docs.rs/about/redirections)[Download](https://docs.rs/about/download)[Rustdoc JSON](https://docs.rs/about/rustdoc-json)[Build queue](https://docs.rs/releases/queue)[Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+
+- [About docs.rs](https://docs.rs/about)
+- [Badges](https://docs.rs/about/badges)
+- [Builds](https://docs.rs/about/builds)
+- [Metadata](https://docs.rs/about/metadata)
+- [Shorthand URLs](https://docs.rs/about/redirections)
+- [Download](https://docs.rs/about/download)
+- [Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+- [Build queue](https://docs.rs/releases/queue)
+- [Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+[docs.rs](https://docs.rs/good_lp/latest/good_lp/)
+- [About docs.rs](https://docs.rs/about)
+- [Badges](https://docs.rs/about/badges)
+- [Builds](https://docs.rs/about/builds)
+- [Metadata](https://docs.rs/about/metadata)
+- [Shorthand URLs](https://docs.rs/about/redirections)
+- [Download](https://docs.rs/about/download)
+- [Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+- [Build queue](https://docs.rs/releases/queue)
+- [Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+[About docs.rs](https://docs.rs/about)
+[Badges](https://docs.rs/about/badges)
+[Builds](https://docs.rs/about/builds)
+[Metadata](https://docs.rs/about/metadata)
+[Shorthand URLs](https://docs.rs/about/redirections)
+[Download](https://docs.rs/about/download)
+[Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+[Build queue](https://docs.rs/releases/queue)
+[Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+- 
+                        [Rust](https://docs.rs/good_lp/latest/good_lp/)
+
+                            [Rust website](https://www.rust-lang.org/)
+                            [The Book](https://doc.rust-lang.org/book/)
+
+                            [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+                            [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+                            [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+                            [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+
+- [Rust website](https://www.rust-lang.org/)
+- [The Book](https://doc.rust-lang.org/book/)
+- [Standard Library API Reference](https://doc.rust-lang.org/std/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+- [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+[Rust](https://docs.rs/good_lp/latest/good_lp/)
+- [Rust website](https://www.rust-lang.org/)
+- [The Book](https://doc.rust-lang.org/book/)
+- [Standard Library API Reference](https://doc.rust-lang.org/std/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+- [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+[Rust website](https://www.rust-lang.org/)
+[The Book](https://doc.rust-lang.org/book/)
+[Standard Library API Reference](https://doc.rust-lang.org/std/)
+[Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+[The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+[Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+## [Crate good_lp](https://docs.rs/good_lp/latest/good_lp/)
+[Crate good_lp](https://docs.rs/good_lp/latest/good_lp/)
+
+## [good_lp](https://docs.rs/good_lp/latest/good_lp/index.html)1.14.2
+[good_lp](https://docs.rs/good_lp/latest/good_lp/index.html)
+- [All Items](https://docs.rs/good_lp/latest/good_lp/all.html)
+[All Items](https://docs.rs/good_lp/latest/good_lp/all.html)
+
+### [Sections](https://docs.rs/good_lp/latest/good_lp/)
+[Sections](https://docs.rs/good_lp/latest/good_lp/)
+- [Solvers](https://docs.rs/good_lp/latest/good_lp/#solvers)
+- [Usage](https://docs.rs/good_lp/latest/good_lp/#usage)
+[Solvers](https://docs.rs/good_lp/latest/good_lp/#solvers)
+[Usage](https://docs.rs/good_lp/latest/good_lp/#usage)
+
+### [Crate Items](https://docs.rs/good_lp/latest/good_lp/#reexports)
+[Crate Items](https://docs.rs/good_lp/latest/good_lp/#reexports)
+- [Re-exports](https://docs.rs/good_lp/latest/good_lp/#reexports)
+- [Modules](https://docs.rs/good_lp/latest/good_lp/#modules)
+- [Macros](https://docs.rs/good_lp/latest/good_lp/#macros)
+- [Structs](https://docs.rs/good_lp/latest/good_lp/#structs)
+- [Traits](https://docs.rs/good_lp/latest/good_lp/#traits)
+[Re-exports](https://docs.rs/good_lp/latest/good_lp/#reexports)
+[Modules](https://docs.rs/good_lp/latest/good_lp/#modules)
+[Macros](https://docs.rs/good_lp/latest/good_lp/#macros)
+[Structs](https://docs.rs/good_lp/latest/good_lp/#structs)
+[Traits](https://docs.rs/good_lp/latest/good_lp/#traits)
+
+# Crate good_lp Copy item path
+
+[Source](https://docs.rs/good_lp/latest/src/good_lp/lib.rs.html#1-192)
+A Linear Programming modeler that is easy to use, performant with large problems, and well-typed.
+
+```
+use good_lp::{variables, variable, default_solver, SolverModel, Solution}; // Create variables in a readable format with a macro... variables!{ vars: a <= 1; 2 <= b <= 4; } // ... or add variables programmatically vars.add(variable().min(2).max(9)); let solution = vars.maximise(10 * (a - b / 5) - b) .using(default_solver) .with(a + 2. << b) // or (a + 2).leq(b) .with(1 + a >> 4. - b) .solve()?; assert_float_eq!(solution.value(a), 1., abs <= 1e-8); assert_float_eq!(solution.value(b), 3., abs <= 1e-8);
+```
+
+
+```
+use good_lp::{variables, variable, default_solver, SolverModel, Solution}; // Create variables in a readable format with a macro... variables!{ vars: a <= 1; 2 <= b <= 4; } // ... or add variables programmatically vars.add(variable().min(2).max(9)); let solution = vars.maximise(10 * (a - b / 5) - b) .using(default_solver) .with(a + 2. << b) // or (a + 2).leq(b) .with(1 + a >> 4. - b) .solve()?; assert_float_eq!(solution.value(a), 1., abs <= 1e-8); assert_float_eq!(solution.value(b), 3., abs <= 1e-8);
+```
+
+### [§](https://docs.rs/good_lp/latest/good_lp/#solvers)Solvers
+[§](https://docs.rs/good_lp/latest/good_lp/#solvers)
+This crate supports multiple solvers, that can be activated using [feature flags](https://docs.rs/crate/good_lp/latest/features).
+
+### [§](https://docs.rs/good_lp/latest/good_lp/#usage)Usage
+[§](https://docs.rs/good_lp/latest/good_lp/#usage)
+You initially create your [variables](https://docs.rs/good_lp/latest/good_lp/macro.variables.html) using variables and [ProblemVariables::add](https://docs.rs/good_lp/latest/good_lp/variable/struct.ProblemVariables.html#method.add).
+Then you create your objective function.If it’s large, you can write rust functions to split complex expressions into components.
+
+```
+use good_lp::{Expression, Variable}; fn total_cost(energy: Variable, time: Variable) -> Expression { energy_cost(energy) + dollars_per_hour * time } fn energy_cost(energy: Variable) -> Expression { let price = fetch_energy_price(energy); energy * price }
+```
+
+
+```
+use good_lp::{Expression, Variable}; fn total_cost(energy: Variable, time: Variable) -> Expression { energy_cost(energy) + dollars_per_hour * time } fn energy_cost(energy: Variable) -> Expression { let price = fetch_energy_price(energy); energy * price }
+```
+
+Then you create a [solver](https://docs.rs/good_lp/latest/good_lp/solvers/index.html) problem model instance
+
+```
+let mut model = my_variables.minimise(my_objective).using(my_solver);
+```
+
+
+```
+let mut model = my_variables.minimise(my_objective).using(my_solver);
+```
+
+Then you add constraints and solve your problem using the methods in [SolverModel](https://docs.rs/good_lp/latest/good_lp/solvers/trait.SolverModel.html).
+
+## Re-exports[§](https://docs.rs/good_lp/latest/good_lp/#reexports)
+
+[§](https://docs.rs/good_lp/latest/good_lp/#reexports)
+
+```
+pub use constraint::[Constraint](https://docs.rs/good_lp/latest/good_lp/constraint/struct.Constraint.html);
+```
+
+[Constraint](https://docs.rs/good_lp/latest/good_lp/constraint/struct.Constraint.html)
+
+```
+pub use solvers::[clarabel](https://docs.rs/good_lp/latest/good_lp/solvers/clarabel/fn.clarabel.html)::clarabel;
+```
+
+[clarabel](https://docs.rs/good_lp/latest/good_lp/solvers/clarabel/fn.clarabel.html)
+
+```
+clarabel
+```
+
+
+```
+pub use solvers::[coin_cbc](https://docs.rs/good_lp/latest/good_lp/solvers/coin_cbc/fn.coin_cbc.html)::coin_cbc;
+```
+
+[coin_cbc](https://docs.rs/good_lp/latest/good_lp/solvers/coin_cbc/fn.coin_cbc.html)
+
+```
+coin_cbc
+```
+
+
+```
+pub use solvers::[coin_cbc](https://docs.rs/good_lp/latest/good_lp/solvers/coin_cbc/fn.coin_cbc.html)::coin_cbc as default_solver;
+```
+
+[coin_cbc](https://docs.rs/good_lp/latest/good_lp/solvers/coin_cbc/fn.coin_cbc.html)
+
+```
+coin_cbc
+```
+
+
+```
+pub use solvers::[highs](https://docs.rs/good_lp/latest/good_lp/solvers/highs/fn.highs.html)::highs;
+```
+
+[highs](https://docs.rs/good_lp/latest/good_lp/solvers/highs/fn.highs.html)
+
+```
+highs
+```
+
+
+```
+pub use solvers::lp_solvers::[LpSolver](https://docs.rs/good_lp/latest/good_lp/solvers/lp_solvers/struct.LpSolver.html);
+```
+
+[LpSolver](https://docs.rs/good_lp/latest/good_lp/solvers/lp_solvers/struct.LpSolver.html)
+
+```
+lp-solvers
+```
+
+
+```
+pub use solvers::lpsolve::[lp_solve](https://docs.rs/good_lp/latest/good_lp/solvers/lpsolve/fn.lp_solve.html);
+```
+
+[lp_solve](https://docs.rs/good_lp/latest/good_lp/solvers/lpsolve/fn.lp_solve.html)
+
+```
+lpsolve
+```
+
+
+```
+pub use solvers::[microlp](https://docs.rs/good_lp/latest/good_lp/solvers/microlp/fn.microlp.html)::microlp;
+```
+
+[microlp](https://docs.rs/good_lp/latest/good_lp/solvers/microlp/fn.microlp.html)
+
+```
+microlp
+```
+
+
+```
+pub use solvers::[solver_name](https://docs.rs/good_lp/latest/good_lp/solvers/fn.solver_name.html);
+```
+
+[solver_name](https://docs.rs/good_lp/latest/good_lp/solvers/fn.solver_name.html)
+
+```
+pub use solvers::[DualValues](https://docs.rs/good_lp/latest/good_lp/solvers/trait.DualValues.html);
+```
+
+[DualValues](https://docs.rs/good_lp/latest/good_lp/solvers/trait.DualValues.html)
+
+```
+pub use solvers::[ModelWithSOS1](https://docs.rs/good_lp/latest/good_lp/solvers/trait.ModelWithSOS1.html);
+```
+
+[ModelWithSOS1](https://docs.rs/good_lp/latest/good_lp/solvers/trait.ModelWithSOS1.html)
+
+```
+pub use solvers::[ObjectiveDirection](https://docs.rs/good_lp/latest/good_lp/solvers/enum.ObjectiveDirection.html);
+```
+
+[ObjectiveDirection](https://docs.rs/good_lp/latest/good_lp/solvers/enum.ObjectiveDirection.html)
+
+```
+pub use solvers::[ResolutionError](https://docs.rs/good_lp/latest/good_lp/solvers/enum.ResolutionError.html);
+```
+
+[ResolutionError](https://docs.rs/good_lp/latest/good_lp/solvers/enum.ResolutionError.html)
+
+```
+pub use solvers::[Solution](https://docs.rs/good_lp/latest/good_lp/solvers/trait.Solution.html);
+```
+
+[Solution](https://docs.rs/good_lp/latest/good_lp/solvers/trait.Solution.html)
+
+```
+pub use solvers::[SolutionStatus](https://docs.rs/good_lp/latest/good_lp/solvers/enum.SolutionStatus.html);
+```
+
+[SolutionStatus](https://docs.rs/good_lp/latest/good_lp/solvers/enum.SolutionStatus.html)
+
+```
+pub use solvers::[SolutionWithDual](https://docs.rs/good_lp/latest/good_lp/solvers/trait.SolutionWithDual.html);
+```
+
+[SolutionWithDual](https://docs.rs/good_lp/latest/good_lp/solvers/trait.SolutionWithDual.html)
+
+```
+pub use solvers::[Solver](https://docs.rs/good_lp/latest/good_lp/solvers/trait.Solver.html);
+```
+
+[Solver](https://docs.rs/good_lp/latest/good_lp/solvers/trait.Solver.html)
+
+```
+pub use solvers::[SolverModel](https://docs.rs/good_lp/latest/good_lp/solvers/trait.SolverModel.html);
+```
+
+[SolverModel](https://docs.rs/good_lp/latest/good_lp/solvers/trait.SolverModel.html)
+
+```
+pub use solvers::[StaticSolver](https://docs.rs/good_lp/latest/good_lp/solvers/trait.StaticSolver.html);
+```
+
+[StaticSolver](https://docs.rs/good_lp/latest/good_lp/solvers/trait.StaticSolver.html)
+
+```
+pub use solvers::[WithInitialSolution](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithInitialSolution.html);
+```
+
+[WithInitialSolution](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithInitialSolution.html)
+
+```
+pub use solvers::[WithMipGap](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithMipGap.html);
+```
+
+[WithMipGap](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithMipGap.html)
+
+## Re-exports[§](https://docs.rs/good_lp/latest/good_lp/#reexports)
+```
+pub use solvers::[WithTimeLimit](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithTimeLimit.html);
+```
+
+[WithTimeLimit](https://docs.rs/good_lp/latest/good_lp/solvers/trait.WithTimeLimit.html)
+
+```
+pub use [variable](https://docs.rs/good_lp/latest/good_lp/variable/fn.variable.html)::variable;
+```
+
+[variable](https://docs.rs/good_lp/latest/good_lp/variable/fn.variable.html)
+
+```
+pub use variable::[ProblemVariables](https://docs.rs/good_lp/latest/good_lp/variable/struct.ProblemVariables.html);
+```
+
+[ProblemVariables](https://docs.rs/good_lp/latest/good_lp/variable/struct.ProblemVariables.html)
+
+```
+pub use variable::[Variable](https://docs.rs/good_lp/latest/good_lp/variable/struct.Variable.html);
+```
+
+[Variable](https://docs.rs/good_lp/latest/good_lp/variable/struct.Variable.html)
+
+```
+pub use variable::[VariableDefinition](https://docs.rs/good_lp/latest/good_lp/variable/struct.VariableDefinition.html);
+```
+
+[VariableDefinition](https://docs.rs/good_lp/latest/good_lp/variable/struct.VariableDefinition.html)
+
+## Modules[§](https://docs.rs/good_lp/latest/good_lp/#modules)
+[§](https://docs.rs/good_lp/latest/good_lp/#modules)
+[constraint](https://docs.rs/good_lp/latest/good_lp/constraint/index.html)
+[solvers](https://docs.rs/good_lp/latest/good_lp/solvers/index.html)
+[variable](https://docs.rs/good_lp/latest/good_lp/variable/index.html)
+[Variable](https://docs.rs/good_lp/latest/good_lp/variable/struct.Variable.html)
+[Expression](https://docs.rs/good_lp/latest/good_lp/struct.Expression.html)
+
+## Macros[§](https://docs.rs/good_lp/latest/good_lp/#macros)
+[§](https://docs.rs/good_lp/latest/good_lp/#macros)
+[constraint](https://docs.rs/good_lp/latest/good_lp/macro.constraint.html)
+
+```
+a + b <= c + d
+```
+
+
+```
+(a + b).leq(c + d)
+```
+
+
+```
+a + b << c + d
+```
+
+[variables](https://docs.rs/good_lp/latest/good_lp/macro.variables.html)
+[ProblemVariables](https://docs.rs/good_lp/latest/good_lp/variable/struct.ProblemVariables.html)
+
+## Structs[§](https://docs.rs/good_lp/latest/good_lp/#structs)
+[§](https://docs.rs/good_lp/latest/good_lp/#structs)
+[Expression](https://docs.rs/good_lp/latest/good_lp/struct.Expression.html)
+
+```
+2x + 3
+```
+
+
+```
+x + y + z
+```
+
+## Traits[§](https://docs.rs/good_lp/latest/good_lp/#traits)
+[§](https://docs.rs/good_lp/latest/good_lp/#traits)
+[CardinalityConstraintSolver](https://docs.rs/good_lp/latest/good_lp/trait.CardinalityConstraintSolver.html)
+[IntoAffineExpression](https://docs.rs/good_lp/latest/good_lp/trait.IntoAffineExpression.html)

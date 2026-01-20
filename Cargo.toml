@@ -1,0 +1,31 @@
+[package]
+name = "rust-calculator-poc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# MILP solver - HiGHS (same capability as SCIP, open source)
+highs = "1.6"
+
+# JSON parsing
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Expression parsing (alternative to ANTLR)
+pest = "2.7"
+pest_derive = "2.7"
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# For HashMap with ordering
+indexmap = { version = "2.0", features = ["serde"] }
+
+[lib]
+name = "rust_calculator"
+path = "src/lib.rs"
+
+[[bin]]
+name = "calculator"
+path = "src/main.rs"

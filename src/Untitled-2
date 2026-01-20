@@ -1,0 +1,470 @@
+[Docs.rs](https://docs.rs/)
+- 
+            [highs-2.0.0](https://docs.rs/highs/latest/highs/)
+
+
+
+                        highs 2.0.0
+
+
+                        [Permalink](https://docs.rs/highs/2.0.0/highs/)
+
+                        [Docs.rs crate page](https://docs.rs/crate/highs/latest)
+
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+
+
+
+
+                            Links
+
+
+                                    [Repository](https://github.com/rust-or/highs)
+
+                                [crates.io](https://crates.io/crates/highs)
+
+
+
+
+                                [Source](https://docs.rs/crate/highs/latest/source/)
+
+
+
+
+                            Owners
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+
+
+
+
+
+
+                            Dependencies
+
+
+
+
+
+                                        [highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+        [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+
+
+
+
+
+
+
+
+                            Versions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/highs/latest)
+
+
+
+
+
+- 
+                        highs 2.0.0
+
+
+- 
+                        [Permalink](https://docs.rs/highs/2.0.0/highs/)
+
+- 
+                        [Docs.rs crate page](https://docs.rs/crate/highs/latest)
+
+- 
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+- Links
+- 
+                                    [Repository](https://github.com/rust-or/highs)
+
+- 
+                                [crates.io](https://crates.io/crates/highs)
+
+- 
+                                [Source](https://docs.rs/crate/highs/latest/source/)
+
+- Owners
+- 
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+- 
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+- Dependencies
+- 
+
+
+                                        [highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+        [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+
+
+
+- [highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+
+- [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+- Versions
+- 
+
+
+
+
+- 
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/highs/latest)
+
+- 
+                [Platform](https://docs.rs/highs/latest/highs/)
+
+
+
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/highs/latest/target-redirect/highs/)
+
+
+- 
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/highs/latest/target-redirect/highs/)
+
+- 
+                [Feature flags](https://docs.rs/crate/highs/latest/features)
+
+[highs-2.0.0](https://docs.rs/highs/latest/highs/)
+- 
+                        highs 2.0.0
+
+
+- 
+                        [Permalink](https://docs.rs/highs/2.0.0/highs/)
+
+- 
+                        [Docs.rs crate page](https://docs.rs/crate/highs/latest)
+
+- 
+
+                            [MIT](https://spdx.org/licenses/MIT)
+
+[Permalink](https://docs.rs/highs/2.0.0/highs/)
+[Docs.rs crate page](https://docs.rs/crate/highs/latest)
+[MIT](https://spdx.org/licenses/MIT)
+- Links
+- 
+                                    [Repository](https://github.com/rust-or/highs)
+
+- 
+                                [crates.io](https://crates.io/crates/highs)
+
+- 
+                                [Source](https://docs.rs/crate/highs/latest/source/)
+
+[Repository](https://github.com/rust-or/highs)
+[crates.io](https://crates.io/crates/highs)
+[Source](https://docs.rs/crate/highs/latest/source/)
+- Owners
+- 
+                                    [lovasoa](https://crates.io/users/lovasoa)
+
+- 
+                                    [github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+
+[lovasoa](https://crates.io/users/lovasoa)
+[github:rust-or:owners](https://crates.io/teams/github:rust-or:owners)
+- Dependencies
+- 
+
+
+                                        [highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+        [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+
+
+
+- [highs-sys ^1.12.0
+
+normal](https://docs.rs/highs-sys/%5E1.12.0/)
+
+- [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+- [highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+
+- [log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+
+[highs-sys ^1.12.0
+
+                    normal](https://docs.rs/highs-sys/%5E1.12.0/)
+[log ^0.4.27
+
+                    normal](https://docs.rs/log/%5E0.4.27/)
+- Versions
+- 
+
+
+
+
+- 
+                                    [100%
+                                        of the crate is documented](https://docs.rs/crate/highs/latest)
+
+[100%
+                                        of the crate is documented](https://docs.rs/crate/highs/latest)
+[Platform](https://docs.rs/highs/latest/highs/)
+- 
+            [x86_64-unknown-linux-gnu](https://docs.rs/crate/highs/latest/target-redirect/highs/)
+
+[x86_64-unknown-linux-gnu](https://docs.rs/crate/highs/latest/target-redirect/highs/)
+[Feature flags](https://docs.rs/crate/highs/latest/features)
+- 
+                        [docs.rs](https://docs.rs/highs/latest/highs/)
+                        [About docs.rs](https://docs.rs/about)[Badges](https://docs.rs/about/badges)[Builds](https://docs.rs/about/builds)[Metadata](https://docs.rs/about/metadata)[Shorthand URLs](https://docs.rs/about/redirections)[Download](https://docs.rs/about/download)[Rustdoc JSON](https://docs.rs/about/rustdoc-json)[Build queue](https://docs.rs/releases/queue)[Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+
+- [About docs.rs](https://docs.rs/about)
+- [Badges](https://docs.rs/about/badges)
+- [Builds](https://docs.rs/about/builds)
+- [Metadata](https://docs.rs/about/metadata)
+- [Shorthand URLs](https://docs.rs/about/redirections)
+- [Download](https://docs.rs/about/download)
+- [Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+- [Build queue](https://docs.rs/releases/queue)
+- [Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+[docs.rs](https://docs.rs/highs/latest/highs/)
+- [About docs.rs](https://docs.rs/about)
+- [Badges](https://docs.rs/about/badges)
+- [Builds](https://docs.rs/about/builds)
+- [Metadata](https://docs.rs/about/metadata)
+- [Shorthand URLs](https://docs.rs/about/redirections)
+- [Download](https://docs.rs/about/download)
+- [Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+- [Build queue](https://docs.rs/releases/queue)
+- [Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+[About docs.rs](https://docs.rs/about)
+[Badges](https://docs.rs/about/badges)
+[Builds](https://docs.rs/about/builds)
+[Metadata](https://docs.rs/about/metadata)
+[Shorthand URLs](https://docs.rs/about/redirections)
+[Download](https://docs.rs/about/download)
+[Rustdoc JSON](https://docs.rs/about/rustdoc-json)
+[Build queue](https://docs.rs/releases/queue)
+[Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+- 
+                        [Rust](https://docs.rs/highs/latest/highs/)
+
+                            [Rust website](https://www.rust-lang.org/)
+                            [The Book](https://doc.rust-lang.org/book/)
+
+                            [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+                            [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+                            [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+                            [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+
+- [Rust website](https://www.rust-lang.org/)
+- [The Book](https://doc.rust-lang.org/book/)
+- [Standard Library API Reference](https://doc.rust-lang.org/std/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+- [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+[Rust](https://docs.rs/highs/latest/highs/)
+- [Rust website](https://www.rust-lang.org/)
+- [The Book](https://doc.rust-lang.org/book/)
+- [Standard Library API Reference](https://doc.rust-lang.org/std/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+- [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+[Rust website](https://www.rust-lang.org/)
+[The Book](https://doc.rust-lang.org/book/)
+[Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+[Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+[The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+[Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+## [Crate highs](https://docs.rs/highs/latest/highs/)
+[Crate highs](https://docs.rs/highs/latest/highs/)
+
+## [highs](https://docs.rs/highs/latest/highs/index.html)2.0.0
+[highs](https://docs.rs/highs/latest/highs/index.html)
+- [All Items](https://docs.rs/highs/latest/highs/all.html)
+[All Items](https://docs.rs/highs/latest/highs/all.html)
+
+### [Sections](https://docs.rs/highs/latest/highs/)
+[Sections](https://docs.rs/highs/latest/highs/)
+- [Usage example](https://docs.rs/highs/latest/highs/#usage-example)[Building a problem constraint by constraint with RowProblem](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)[Building a problem variable by variable with ColProblem](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)[Integer variables](https://docs.rs/highs/latest/highs/#integer-variables)
+- [Building a problem constraint by constraint with RowProblem](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)
+- [Building a problem variable by variable with ColProblem](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)
+- [Integer variables](https://docs.rs/highs/latest/highs/#integer-variables)
+[Usage example](https://docs.rs/highs/latest/highs/#usage-example)
+- [Building a problem constraint by constraint with RowProblem](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)
+- [Building a problem variable by variable with ColProblem](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)
+- [Integer variables](https://docs.rs/highs/latest/highs/#integer-variables)
+[Building a problem constraint by constraint with RowProblem](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)
+[Building a problem variable by variable with ColProblem](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)
+[Integer variables](https://docs.rs/highs/latest/highs/#integer-variables)
+
+### [Crate Items](https://docs.rs/highs/latest/highs/#structs)
+[Crate Items](https://docs.rs/highs/latest/highs/#structs)
+- [Structs](https://docs.rs/highs/latest/highs/#structs)
+- [Enums](https://docs.rs/highs/latest/highs/#enums)
+- [Type Aliases](https://docs.rs/highs/latest/highs/#types)
+[Structs](https://docs.rs/highs/latest/highs/#structs)
+[Enums](https://docs.rs/highs/latest/highs/#enums)
+[Type Aliases](https://docs.rs/highs/latest/highs/#types)
+
+# Crate highs Copy item path
+
+[Source](https://docs.rs/highs/latest/src/highs/lib.rs.html#1-860)
+Safe rust binding to the [HiGHS](https://highs.dev) linear programming solver.
+
+### [§](https://docs.rs/highs/latest/highs/#usage-example)Usage example
+
+[§](https://docs.rs/highs/latest/highs/#usage-example)
+
+#### [§](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)Building a problem constraint by constraint with [RowProblem](https://docs.rs/highs/latest/highs/type.RowProblem.html)
+[§](https://docs.rs/highs/latest/highs/#building-a-problem-constraint-by-constraint-with-rowproblem)
+[RowProblem](https://docs.rs/highs/latest/highs/type.RowProblem.html)
+Useful for traditional problem modelling where you first declare your variables, then add constraints one by one.
+
+```
+use highs::{Sense, Model, HighsModelStatus, RowProblem}; // max: x + 2y + z // under constraints: // c1: 3x + y <= 6 // c2: y + 2z <= 7 let mut pb = RowProblem::default(); // Create a variable named x, with a coefficient of 1 in the objective function, // that is bound between 0 and +∞. let x = pb.add_column(1., 0..); let y = pb.add_column(2., 0..); let z = pb.add_column(1., 0..); // constraint c1: x*3 + y*1 is bound to ]-∞; 6] pb.add_row(..=6, &[(x, 3.), (y, 1.)]); // constraint c2: y*1 + z*2 is bound to ]-∞; 7] pb.add_row(..=7, &[(y, 1.), (z, 2.)]); let solved = pb.optimise(Sense::Maximise).solve(); assert_eq!(solved.status(), HighsModelStatus::Optimal); let solution = solved.get_solution(); // The expected solution is x=0 y=6 z=0.5 assert_eq!(solution.columns(), vec![0., 6., 0.5]); // All the constraints are at their maximum assert_eq!(solution.rows(), vec![6., 7.]);
+```
+
+
+```
+use highs::{Sense, Model, HighsModelStatus, RowProblem}; // max: x + 2y + z // under constraints: // c1: 3x + y <= 6 // c2: y + 2z <= 7 let mut pb = RowProblem::default(); // Create a variable named x, with a coefficient of 1 in the objective function, // that is bound between 0 and +∞. let x = pb.add_column(1., 0..); let y = pb.add_column(2., 0..); let z = pb.add_column(1., 0..); // constraint c1: x*3 + y*1 is bound to ]-∞; 6] pb.add_row(..=6, &[(x, 3.), (y, 1.)]); // constraint c2: y*1 + z*2 is bound to ]-∞; 7] pb.add_row(..=7, &[(y, 1.), (z, 2.)]); let solved = pb.optimise(Sense::Maximise).solve(); assert_eq!(solved.status(), HighsModelStatus::Optimal); let solution = solved.get_solution(); // The expected solution is x=0 y=6 z=0.5 assert_eq!(solution.columns(), vec![0., 6., 0.5]); // All the constraints are at their maximum assert_eq!(solution.rows(), vec![6., 7.]);
+```
+
+
+#### [§](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)Building a problem variable by variable with [ColProblem](https://docs.rs/highs/latest/highs/type.ColProblem.html)
+[§](https://docs.rs/highs/latest/highs/#building-a-problem-variable-by-variable-with-colproblem)
+[ColProblem](https://docs.rs/highs/latest/highs/type.ColProblem.html)
+Useful for resource allocation problems and other problems when you know in advance the number of constraints and their bounds, but dynamically add new variables to the problem.
+This is slightly more efficient than building the problem constraint by constraint.
+
+```
+use highs::{ColProblem, Sense}; let mut pb = ColProblem::new(); // We cannot use more then 5 units of sugar in total. let sugar = pb.add_row(..=5); // We cannot use more then 3 units of milk in total. let milk = pb.add_row(..=3); // We have a first cake that we can sell for 2€. Baking it requires 1 unit of milk and 2 of sugar. pb.add_integer_column(2., 0.., &[(sugar, 2.), (milk, 1.)]); // We have a second cake that we can sell for 8€. Baking it requires 2 units of milk and 3 of sugar. pb.add_integer_column(8., 0.., &[(sugar, 3.), (milk, 2.)]); // Find the maximal possible profit let solution = pb.optimise(Sense::Maximise).solve().get_solution(); // The solution is to bake 1 cake of each sort assert_eq!(solution.columns(), vec![1., 1.]);
+```
+
+### [§](https://docs.rs/highs/latest/highs/#usage-example)Usage example
+
+```
+use highs::{ColProblem, Sense}; let mut pb = ColProblem::new(); // We cannot use more then 5 units of sugar in total. let sugar = pb.add_row(..=5); // We cannot use more then 3 units of milk in total. let milk = pb.add_row(..=3); // We have a first cake that we can sell for 2€. Baking it requires 1 unit of milk and 2 of sugar. pb.add_integer_column(2., 0.., &[(sugar, 2.), (milk, 1.)]); // We have a second cake that we can sell for 8€. Baking it requires 2 units of milk and 3 of sugar. pb.add_integer_column(8., 0.., &[(sugar, 3.), (milk, 2.)]); // Find the maximal possible profit let solution = pb.optimise(Sense::Maximise).solve().get_solution(); // The solution is to bake 1 cake of each sort assert_eq!(solution.columns(), vec![1., 1.]);
+```
+
+
+```
+use highs::{Sense, Model, HighsModelStatus, ColProblem}; // max: x + 2y + z // under constraints: // c1: 3x + y <= 6 // c2: y + 2z <= 7 let mut pb = ColProblem::default(); let c1 = pb.add_row(..6.); let c2 = pb.add_row(..7.); // x pb.add_column(1., 0.., &[(c1, 3.)]); // y pb.add_column(2., 0.., &[(c1, 1.), (c2, 1.)]); // z pb.add_column(1., 0.., vec![(c2, 2.)]); let solved = pb.optimise(Sense::Maximise).solve(); assert_eq!(solved.status(), HighsModelStatus::Optimal); let solution = solved.get_solution(); // The expected solution is x=0 y=6 z=0.5 assert_eq!(solution.columns(), vec![0., 6., 0.5]); // All the constraints are at their maximum assert_eq!(solution.rows(), vec![6., 7.]);
+```
+
+
+```
+use highs::{Sense, Model, HighsModelStatus, ColProblem}; // max: x + 2y + z // under constraints: // c1: 3x + y <= 6 // c2: y + 2z <= 7 let mut pb = ColProblem::default(); let c1 = pb.add_row(..6.); let c2 = pb.add_row(..7.); // x pb.add_column(1., 0.., &[(c1, 3.)]); // y pb.add_column(2., 0.., &[(c1, 1.), (c2, 1.)]); // z pb.add_column(1., 0.., vec![(c2, 2.)]); let solved = pb.optimise(Sense::Maximise).solve(); assert_eq!(solved.status(), HighsModelStatus::Optimal); let solution = solved.get_solution(); // The expected solution is x=0 y=6 z=0.5 assert_eq!(solution.columns(), vec![0., 6., 0.5]); // All the constraints are at their maximum assert_eq!(solution.rows(), vec![6., 7.]);
+```
+
+
+#### [§](https://docs.rs/highs/latest/highs/#integer-variables)Integer variables
+[§](https://docs.rs/highs/latest/highs/#integer-variables)
+HiGHS supports mixed integer-linear programming. You can use add_integer_column to add an integer variable to the problem, and the solution is then guaranteed to contain a whole number as a value for this variable.
+
+```
+add_integer_column
+```
+
+
+```
+use highs::{Sense, Model, HighsModelStatus, ColProblem}; // maximize: x + 2y under constraints x + y <= 3.5 and x - y >= 1 let mut pb = ColProblem::default(); let c1 = pb.add_row(..3.5); let c2 = pb.add_row(1..); // x (continuous variable) pb.add_column(1., 0.., &[(c1, 1.), (c2, 1.)]); // y (integer variable) pb.add_integer_column(2., 0.., &[(c1, 1.), (c2, -1.)]); let solved = pb.optimise(Sense::Maximise).solve(); // The expected solution is x=2.5 y=1 assert_eq!(solved.get_solution().columns(), vec![2.5, 1.]);
+```
+
+
+```
+use highs::{Sense, Model, HighsModelStatus, ColProblem}; // maximize: x + 2y under constraints x + y <= 3.5 and x - y >= 1 let mut pb = ColProblem::default(); let c1 = pb.add_row(..3.5); let c2 = pb.add_row(1..); // x (continuous variable) pb.add_column(1., 0.., &[(c1, 1.), (c2, 1.)]); // y (integer variable) pb.add_integer_column(2., 0.., &[(c1, 1.), (c2, -1.)]); let solved = pb.optimise(Sense::Maximise).solve(); // The expected solution is x=2.5 y=1 assert_eq!(solved.get_solution().columns(), vec![2.5, 1.]);
+```
+
+## Structs[§](https://docs.rs/highs/latest/highs/#structs)
+[§](https://docs.rs/highs/latest/highs/#structs)
+[Col](https://docs.rs/highs/latest/highs/struct.Col.html)
+[ColMatrix](https://docs.rs/highs/latest/highs/struct.ColMatrix.html)
+[Model](https://docs.rs/highs/latest/highs/struct.Model.html)
+[Problem](https://docs.rs/highs/latest/highs/struct.Problem.html)
+
+```
+MATRIX
+```
+
+[ColProblem](https://docs.rs/highs/latest/highs/type.ColProblem.html)
+[RowProblem](https://docs.rs/highs/latest/highs/type.RowProblem.html)
+[Row](https://docs.rs/highs/latest/highs/struct.Row.html)
+[RowMatrix](https://docs.rs/highs/latest/highs/struct.RowMatrix.html)
+[Solution](https://docs.rs/highs/latest/highs/struct.Solution.html)
+[SolvedModel](https://docs.rs/highs/latest/highs/struct.SolvedModel.html)
+
+## Enums[§](https://docs.rs/highs/latest/highs/#enums)
+[§](https://docs.rs/highs/latest/highs/#enums)
+[HighsModelStatus](https://docs.rs/highs/latest/highs/enum.HighsModelStatus.html)
+[HighsSolutionStatus](https://docs.rs/highs/latest/highs/enum.HighsSolutionStatus.html)
+[HighsStatus](https://docs.rs/highs/latest/highs/enum.HighsStatus.html)
+[Sense](https://docs.rs/highs/latest/highs/enum.Sense.html)
+
+## Type Aliases[§](https://docs.rs/highs/latest/highs/#types)
+[§](https://docs.rs/highs/latest/highs/#types)
+[ColProblem](https://docs.rs/highs/latest/highs/type.ColProblem.html)
+[Problem<ColMatrix>](https://docs.rs/highs/latest/highs/struct.Problem.html#impl)
+
+```
+Problem<ColMatrix>
+```
+
+[RowProblem](https://docs.rs/highs/latest/highs/type.RowProblem.html)
+[Problem<RowMatrix>](https://docs.rs/highs/latest/highs/struct.Problem.html#impl-1)
+
+```
+Problem<RowMatrix>
+```
